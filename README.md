@@ -1,36 +1,57 @@
 # 👩🏻‍💻 Giovanna Cordeiro
-**`Desenvolvedora Full Stack | DevOps`**
+**`Backend Engineer | PHP (Laravel) | APIs | Docker | CI/CD`**
 
-Sou formada em **Ciência da Computação** pela **UNIP** e possuo **pós-graduação em DevOps**.  
-Tenho interesse em entender aplicações de ponta a ponta — do código à infraestrutura — trabalhando com automação, containers, cloud e boas práticas de entrega contínua.
+Backend Engineer experienced in building and maintaining production-ready systems using PHP and Laravel.
 
-Aqui você encontrará projetos, estudos e experimentos que acompanham minha evolução na área de desenvolvimento e DevOps.
+I focus on designing scalable backend systems, structuring clean and maintainable architectures, integrating third-party services, and improving system reliability through containerization and CI/CD pipelines.
 
----
-
-### 🚀 Tecnologias
-
-**Backend & Frontend**
-<br/>
-<img align="left" alt="PHP" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"/>
-<img align="left" alt="Laravel" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"/>
-<img align="left" alt="Vue.js" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"/>
-
-<br/><br/>
-
-**DevOps & Cloud**
-<br/>
-<img align="left" alt="Docker" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"/>
-<img align="left" alt="Kubernetes" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg"/>
-<img align="left" alt="Terraform" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg"/>
-<img align="left" alt="AWS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"/>
-<img align="left" alt="Jenkins" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg"/>
-
-<br/><br/>
+With a postgraduate degree in DevOps, I bring a broader perspective on infrastructure, automation, and continuous delivery — contributing beyond application code.
 
 ---
 
-### 💼 Em busca de oportunidades
-Atualmente focada em oportunidades nas áreas de **Desenvolvimento**, **DevOps** e **Cloud**, onde eu possa aplicar e expandir meus conhecimentos.
+## 🚀 Featured Projects
 
-📫 **Vamos conversar?**
+### 🔹 InviteHub
+Backend-focused Laravel application built with Inertia.js following a monolithic architecture with SPA behavior.
+
+Key engineering aspects:
+- Role-based access control (RBAC)
+- Secure invitation token lifecycle
+- Authentication & authorization flows
+- Service layer organization
+- Dockerized environment
+- CI-ready structure
+
+👉 [View Project](https://github.com/Gioxcx/invitehub)
+
+---
+
+## 🛠 Tech Stack
+
+**Backend**
+- PHP
+- Laravel
+- REST APIs
+- MySQL
+- Redis
+
+**DevOps & Infrastructure**
+- Docker
+- CI/CD
+- GitHub Actions
+- Linux
+
+---
+
+## 🧠 Engineering Principles
+
+- Clean Architecture mindset
+- SOLID principles
+- Maintainable and testable code
+- Continuous improvement
+
+## 🌍 Currently Looking For
+
+Backend Engineer roles in international or multinational environments where I can contribute to scalable and production-ready systems.
+
+📫 Let’s connect on [LinkedIn](https://www.linkedin.com/in/giovanna-cordeiro-715b901a1/)
